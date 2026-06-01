@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+</head>
+<body>
+    <pre>
+        Event is an action or occurence done during the user in action in the web pages
+        onclick(), ondbclick(), onsubmit(), onload(), onmouseover(), onmouseout(), onmousemove(), onkeydown(when key is pressed), onkeyup(when key is released)
+    </pre>
+    <button onclick="demo()">Click me</button>
+    <h2 id="result"></h2>
+    <button onmouseover="demofunction()" onmouseout="test()">Hover me</button>
+    <script>
+        const demo =()=>{
+            // document.write(new Date())
+            document.getElementbyId("result").innerHTML= new Date()
+        }
+
+        function demofunction(){
+            document.getElementbyId('test').innnerHTML = "This is a hover"
+        }
+
+        const test() =>{
+            document.getElementById('test').innerHTML = ""
+        }
+    </script>
+    
+</body>
+</html>

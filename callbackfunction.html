@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>callback function</title>
+</head>
+<body>
+    <div></div>
+
+    <script>
+const news=[{newsTitle:'first title', content:'news content goes here...'},
+{newsTitle:'second title', content:'second content goes here'}
+
+]
+
+// setTimeout(demofunction, timeinterval) yei syntx use vako xa tala ko timeout function
+
+function newshow(){
+    setTimeout(()=>{
+        let results = ""
+        news.forEach(post=>{
+            results+=<li>${post.newsTitle}</li>
+
+        })
+        document.querySelector('div').innerHTML= results
+
+    }, 1000)
+}
+
+newshow()
+
+
+function addNews(newN, callback_func){
+    setTimeout(()=>{
+
+    }
+        
+    , 2000)
+}
+
+    </script>
+</body>
+</html>

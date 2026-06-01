@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statement</title>
+</head>
+<body>
+    <pre>
+        i> if Statement
+        ii> else-if Statement
+        iii> nested if statement
+    </pre>
+    <script>
+        // if statement
+        // let x = Number(prompt("enter your number"))
+        // if(x >=0){
+        //     document.write(`${x} is a positive number`)
+        // }
+        // else{
+        //     document.write(`${x} is a negative number`)
+        // }
+        // else if statement
+        // let y = Number(prompt("Enter your number"))
+        // if(y >0){
+        //     document.write(`${y} is a positive number`)
+        // }
+        // else if (y ==0){
+        //     document.write(`Zero`)
+        // }
+        // else{
+        //     document.write(`${y} is a negative number`)
+        // }
+        let username=prompt("Enter your username")
+        const username1 = "admin"
+        const username2 = "normaluser"
+        if(username == username1){
+            alert("Welcome to Admin Dashboard")
+
+            let attendence = prompt("Enter staff attendence")
+            if (attendence == "Full"){
+                document.write("Attendence is Full")
+            }
+            else if(attendence == "Half"){
+                document.write("Attendence is Half")
+            }
+            else if(attendence == "Morning"){
+                document.write("Attendence is Morning")
+            }
+            else{
+                document.write("Absent")
+            }
+        }
+        else if(username == username2){
+            alert("Welcome to user dashboard")
+        }
+        else{
+            document.write("Kindly check your password")
+        }
+ 
+    </script>
+</body>
+</html>

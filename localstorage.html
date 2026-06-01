@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="remove()">Remove</button>
+    <script>
+        // localstorage is data storage type that store in Javascript
+        localStorage.setItem('javascript',"we are reading localstorage")
+        const data = localStorage.getItem('Javascript')
+
+        console.log(data)
+
+        const remove=()=>{
+            localStorage.removeItem('Javascript')
+
+        }
+        //JSON - Javascript Object Notation
+        const student = {
+            'firstname': 'Prince' ,
+            'lastname': 'Kafle' ,
+            'age': 16 ,
+            'height': 5.6 ,
+            'subjects': ['HTML' , 'CSS' , 'Javascript']
+        }
+        localStorage.setItem('student1' , JSON.stringify(student))
+        const checkdata = JSON.parse(localStorage.getItem('student1'))
+        
+
+        // document.write(`${checkdata.firstname}`)
+        // document.write(`${checkdata.lastname}`)
+        document.querySelector("h2").innerHTML = checkdata.firstname;
+        document.querySelector("h3").innerHTML = checkdata.subjects[2];        
+    </script>
+</body>
+</html>

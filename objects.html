@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <pre>
+        objects are used to store multiple values in key:value pair
+    </pre>
+    <script>
+        const student = {
+            first_name : "Ram",
+            last_name : "Shrestha",
+            age : 17,
+            address : "Kathmandu",
+            marks : 60,
+            education : "Bachelor 1st sem",
+            detail : function(){
+                return this.first_name + " "+ this.last_name+ " living in " +this.address+" currently studing at"+ this.education
+            },
+            
+
+        }
+        document.write(`${ student.first_name}`)
+        document.write(`${student.detail()}`)
+    </script>
+    
+</body>
+</html>

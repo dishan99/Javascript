@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Statement</title>
+</head>
+<body>
+    <script>
+        // switch statement is used to run the block code when certain case meet
+        // let x = Number(prompt("Enter a number from 1 to 7"))
+        // switch(x){
+        //     case 1:
+        //         document.write("sunday")
+        //         break
+        //     case 2:
+        //         document.write("Monday")
+        //         break
+        //     case 3:
+        //         document.write("Tuesday")
+        //         break
+        //     case 4:
+        //         document.write("Wednesday")
+        //         break
+        //     case 5:
+        //         document.write("Thursday")
+        //         break
+        //     case 6:
+        //         document.write("Friday")
+        //         break
+        //     case 7:
+        //         document.write("Saturday")
+        //         break
+        //     default:
+        //         document.write("Invalid Operatio n")   
+        // }
+        let x = Number(prompt("Enter your pin"))
+        switch(x){
+            case 1234:
+                alert("Welcome to ATM Dashboard")
+                let y = Number(prompt("Choose a number \n1. Fashcash \n2. Withdraw \n3.Bank Balance \n4. Cancel"))
+                switch(y){
+                    case 1:
+                        alert("Welcome to Fashcash")
+                        let a = Number(prompt("Choose a number \n1. 1000 \n2. 2000 \n3. 5000 \n4. 10000"))\
+                        switch(a){
+                            case 1:
+                                document.write("You have withdrawn amount of 1000")
+                                break
+                            case 2:
+                                document.write("You have withdrawn amount of 2000")
+                                break
+                            case 3:
+                                document.write("You have withdrawn amount of 5000")
+                                break
+                            case 4:
+                                document.write("You have withdrawn amount of 10000")
+                                break
+                            default:
+                                document.write("Enter a valid number")
+                        }
+                        break
+                        case 2:
+                            alert("Welcome to Withdraw Section")
+                            let b = Number(prompt("Choose required amount to be withdrawn\n 1.1000 \n2. 2000 \n3. 5000 \n4.10000"))
+                            switch(b){
+                                case 1:
+                                    document.write(" amount of 1000 withdrawn")
+                                    break
+                                case 2:
+                                    document.write("amount of 2000 withdrawn")
+                                    break
+                                case 3:
+                                    document.write("amount of 5000 withdrawn")
+                                    break
+                                case 4:
+                                    document.write("amount of 10000 withdrawn")
+                                    break
+                                    default:
+                                        document.write("Enter valid number")
+                            }
+                            break
+                            case 3:
+                                alert("Welcome to Bank Balance")
+                                let c = Number(prompt("Enter your bank balance"))
+                                switch(c){
+                                    case 1:
+                                        document.write(`${c} is your required bank balance`)
+                                        break
+                                    default:
+                                        document.write("Insufficient Bank Balance")
+                                }
+                                break
+                                case 4: 
+                                document.write("Cancel")
+                                break
+
+                            
+
+
+                                
+                        
+                            
+                }
+                break
+
+                
+        }
+        document.write("Invalid Operation")
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // spreed operator
+         const a = [1,2,3,4,5]
+         const b = ['a','b','c','d']
+
+         const subject = ['HTML', 'CSS', 'Javascript']
+
+         const c = [...a,...b,...c]
+         console.log(c)
+
+
+        //rest operator
+        const newShow=(...result)=>{
+            return ['bootstrap', result]
+        }
+        const subjects = newShow(['HTML', 'CSS', 'Javascript'])
+        document.write(`${subjects}`)
+
+
+    </script>
+    
+</body>
+</html>

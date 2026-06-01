@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <pre>
+        array is used to store multiple values
+    </pre>
+    <script>
+        const p_language = ['Python' , 'Javascript' , 'Java', 'C#', 'PHP']
+        document.write(`${p_language}`)
+
+        //length
+        document.write(`${p_language.length} <br>`)
+
+        //to add the element at the end of the array we push
+        p_language.push('Ruby')
+        document.write(`${p_language} `)
+
+        //to delete the element at the end of the array we pop
+        p_language.pop()
+        document.write(`${p_language} <br>`)
+
+        //to add the element at the first of the array use unshift
+        p_language.unshift('Kotlin')
+
+        //to remove the element from the first position of array
+        p_language.shift()
+        document.write(`${p_language} <br>`)
+
+
+        s_language = ['HTML', 'XML', 'CSS']
+        joined_array = p_language.concat(s_language)
+        document.writeline(`${joined_array}`)
+
+        document.write(`${s-s_language.sort()}`)
+        document.write(`${p_language.reverse()}`)
+
+
+        p_language.splice(2,0,'Go Lang','Kotlin')
+        document.write(`${p_language}`)
+
+
+    </script>
+    
+</body>
+</html>

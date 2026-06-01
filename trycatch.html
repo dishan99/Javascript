@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- to handle the normal flow of operation -->
+    <script>
+        // try{
+        //     promt("Enter a number")
+        // }
+        // catch(err){
+        //     console.log(err.message)
+        // }
+        try{
+            x = Number(prompt("Enter a Number"))
+            y = Number(prompt("Enter a Number"))    
+            if(y==0){
+                throw new Error("Zero cannot divide another number")
+            }
+            else{
+                document.write(x/y)
+            }
+            }
+            catch(err){
+                console.log(err.message)
+            }
+        document.write("Prince")
+    </script>
+    
+</body>
+</html>
